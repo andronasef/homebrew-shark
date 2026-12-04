@@ -1,6 +1,6 @@
 cask "shark" do
-  version "1.0.0-alpha.7"
-  sha256 "a6a01e1e0f2d87268c057c1f1f7017152c2fea51dbf29ab8f77da618ee3896a0"
+  version "1.1.0"
+  sha256 "ff2649d3ba705b3ffcfdcf9cccca081cd29a5fc9464dcc0c4dbdf3d0465a1943"
 
   url "https://github.com/andronasef/shark/releases/download/v#{version}/Shark-#{version}.dmg"
   name "Shark"
